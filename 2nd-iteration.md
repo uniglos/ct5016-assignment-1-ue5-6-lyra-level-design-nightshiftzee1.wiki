@@ -5,4 +5,5 @@ Removed the fog. Removed the basement. Moved cars to top floor to add to cover a
 Added heals in areas I wanted people to play around more. Removed the cover on the tower and made it taller to look over the bridge and cars area. Moved the stairs from basement to go around the back of house to allow a flank route to roof. Removed a hole in the van as nobody really used them. Added wheels to the van to add to cover and holding the corners near van. I could have made it so they didn't show on the inside by making the negative box brush set to last but I didn't want to as I like the idea of the wheels getting in the way and it reminds me of how cars have slight bumps on the inside to hide the wheels.
 <img width="1000" src="https://github.com/user-attachments/assets/8689112e-9fa0-4c43-be53-78b8174513e1" /> <br>
 Proof I could've but chose not to.
-
+<img width="1000" src="https://github.com/user-attachments/assets/98b27ad3-4347-4257-8823-fc6f60672399" /> <br>
+I added colors at the teleports to make them more obvious so people would use them more.
