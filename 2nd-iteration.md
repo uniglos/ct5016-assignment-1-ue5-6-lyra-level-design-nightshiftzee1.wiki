@@ -6,4 +6,4 @@ Added heals in areas I wanted people to play around more. Removed the cover on t
 <img width="1000" src="https://github.com/user-attachments/assets/8689112e-9fa0-4c43-be53-78b8174513e1" /> <br>
 Proof I could've but chose not to.
 <img width="1000" src="https://github.com/user-attachments/assets/98b27ad3-4347-4257-8823-fc6f60672399" /> <br>
-I added colors at the teleports to make them more obvious so people would use them more.
+I added colors at the teleports to make them more obvious so people would use them more. Made the grenades to 25 damage per direct hit but charge up every 2 seconds.
